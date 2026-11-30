@@ -26,7 +26,7 @@ export const FAQS: FaqItem[] = [
   },
   {
     q: 'Which network would JustMobile use?',
-    a: "JustMobile mobile services are powered by the Telstra Wholesale Mobile Network, reaching 98.8% of the Australian population with robust 4G and 5G coverage spanning over 1.4 million square kilometres.",
+    a: "JUSTmobile uses the Telstra Wholesale Mobile Network — visit our Coverage Map page (/coverage) to learn more. The Telstra Wholesale Mobile Network covers more than 1.4 million sq km of Australia's landmass, with 4G on all plans and 5G access on 45GB+ plans in selected areas.",
   },
   {
     q: 'Are these handset prices and stock live?',

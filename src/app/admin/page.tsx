@@ -113,10 +113,10 @@ export default function AdminPage() {
 
   // Broadcast Draft Box State
   const [broadcastSubject, setBroadcastSubject] = useState(
-    'Exclusive 5G Offer: 65GB for $40/mo on Telstra Wholesale'
+    'Exclusive 5G Offer: 65GB for $40/mo with JustMobile'
   );
   const [broadcastMessage, setBroadcastMessage] = useState(
-    `G'day,\n\nReady for Australia's straightforward mobile challenger? Switch today and get our flagship 65GB 5G Auto Plan for just $40/month with Zero Bill Shock and full Telstra Wholesale coverage.\n\nKeep your current number with zero downtime or pick a brand new 04XX mobile.\n\nClaim your eSIM instantly online: https://justmobile.com.au`
+    `G'day,\n\nReady for Australia's straightforward mobile challenger? Switch today and get our flagship 65GB 5G Auto Plan for just $40/month with Zero Bill Shock and no lock-in contract.\n\nKeep your current number with zero downtime or pick a brand new 04XX mobile.\n\nClaim your eSIM instantly online: https://justmobile.com.au`
   );
   const [sendingBroadcast, setSendingBroadcast] = useState(false);
   const [broadcastAlert, setBroadcastAlert] = useState<{ type: 'success' | 'error'; message: string } | null>(null);
@@ -235,14 +235,14 @@ export default function AdminPage() {
 
   const handleApplyTemplate = (type: 'deal' | 'network' | 'esim') => {
     if (type === 'deal') {
-      setBroadcastSubject('Special Offer: 65GB 5G Plan for $40 on Telstra Wholesale');
+      setBroadcastSubject('Special Offer: 65GB 5G Plan for $40 with JustMobile');
       setBroadcastMessage(
-        `G'day,\n\nReady for Australia's straightforward mobile challenger? Switch today and get our flagship 65GB 5G Auto Plan for just $40/month with Zero Bill Shock and full Telstra Wholesale coverage.\n\nKeep your current number with zero downtime or pick a brand new 04XX mobile.\n\nClaim your eSIM instantly online: https://justmobile.com.au`
+        `G'day,\n\nReady for Australia's straightforward mobile challenger? Switch today and get our flagship 65GB 5G Auto Plan for just $40/month with Zero Bill Shock and no lock-in contract.\n\nKeep your current number with zero downtime or pick a brand new 04XX mobile.\n\nClaim your eSIM instantly online: https://justmobile.com.au`
       );
     } else if (type === 'network') {
       setBroadcastSubject('Network Update: High-Speed 5G Coverage Across Australia');
       setBroadcastMessage(
-        `G'day,\n\nExperience reliable Australian mobile coverage powered by the Telstra Wholesale 5G & 4G network reaching over 98.8% of the Australian population.\n\nTransparent pricing, no lock-in contracts, and zero hidden fees.\n\nExplore our coverage and plans: https://justmobile.com.au#network`
+        `G'day,\n\nJUSTmobile uses the Telstra Wholesale Mobile Network, click here (https://justmobile.com.au/coverage) to learn more. The Telstra Wholesale Mobile Network covers more than 1.4 million sq km of Australia's landmass.\n\nTransparent pricing, no lock-in contracts, and zero hidden fees.\n\nExplore our coverage and plans: https://justmobile.com.au/coverage`
       );
     } else if (type === 'esim') {
       setBroadcastSubject('Instant Digital eSIM: Activated in Under 60 Seconds');
@@ -637,7 +637,7 @@ export default function AdminPage() {
                   </div>
                   <div className={styles.previewFooter}>
                     JustMobile Australia · Less telco. More you.<br/>
-                    ABN 48 672 819 204 · Telstra 5G Wholesale Network
+                    ABN 48 672 819 204 · JustMobile Pty Ltd
                   </div>
                 </div>
               </div>

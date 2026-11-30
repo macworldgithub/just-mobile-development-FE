@@ -1385,7 +1385,7 @@ export default function AccountPage() {
               {hasActivePlan ? `Welcome back, ${user.name.split(' ')[0]}` : `Welcome to JustMobile, ${user.name.split(' ')[0]}`}
             </h1>
             <p className={styles.greetingSub}>
-              Customer ID: {user.custNo || formatAccountId(user.id)} · {hasActivePlan ? 'Connected to Telstra 5G Wholesale Network' : 'Account Ready · Ready to Activate Plan'}
+              Customer ID: {user.custNo || formatAccountId(user.id)} · {hasActivePlan ? 'Connected to JustMobile 5G Mobile Network' : 'Account Ready · Ready to Activate Plan'}
             </p>
           </div>
         </div>
@@ -1643,11 +1643,11 @@ export default function AccountPage() {
                     <span>✓ Mobile Number Port Completed</span>
                   </h3>
                   <span className={styles.badgePortActive}>
-                    ✓ ACTIVE ON TELSTRA 5G
+                    ✓ ACTIVE ON 5G NETWORK
                   </span>
                 </div>
                 <div className={styles.portBody}>
-                  Mobile number <strong>{portOrder.msn}</strong> has been released by your previous carrier and is fully active on JustMobile 5G Wholesale.
+                  Mobile number <strong>{portOrder.msn}</strong> has been released by your previous carrier and is fully active on JustMobile.
                   {portOrder.completedAt && (
                     <div style={{ fontSize: '12px', color: '#556253', marginTop: '4px' }}>
                       Activated at: {new Date(portOrder.completedAt).toLocaleString()}
@@ -1665,7 +1665,7 @@ export default function AccountPage() {
                       {activeMobile || '04XX XXX XXX'}
                     </div>
                     <span style={{ fontSize: '13px', color: '#697866' }}>
-                      Allocated Telstra Wholesale 5G Mobile · Unlimited AU Calls & Texts
+                      Allocated JustMobile 5G Service · Unlimited AU Calls & Texts
                     </span>
                   </div>
                   <span className={styles.statusActive}>Active · eSIM</span>
@@ -1757,7 +1757,7 @@ export default function AccountPage() {
                       You have not selected a mobile package yet
                     </h2>
                     <p style={{ fontSize: '13.5px', color: '#556253', margin: 0, lineHeight: 1.5 }}>
-                      Your JustMobile customer profile <strong>#{user.custNo || '—'}</strong> is registered and verified. Choose any month-to-month plan below to activate instant digital eSIM access on Australia's Telstra Wholesale 5G Network.
+                      Your JustMobile customer profile <strong>#{user.custNo || '—'}</strong> is registered and verified. Choose any month-to-month plan below to activate instant digital eSIM access.
                     </p>
                   </div>
                 </div>
@@ -2858,7 +2858,7 @@ export default function AccountPage() {
               <div>
                 <h2 className={styles.modalTitleLarge}>Plan & Service Management</h2>
                 <p className={styles.modalSubtitleMuted}>
-                  Direct carrier provisioning on Telstra Wholesale 5G · Connected to Cust #{user.custNo || 'CUST990001'}
+                  Direct carrier provisioning · Connected to Cust #{user.custNo || 'CUST990001'}
                 </p>
               </div>
               <button
@@ -2931,7 +2931,7 @@ export default function AccountPage() {
                   {hasActivePlan ? (
                     <>Select a plan to upgrade or change active line <strong>{activeMobile}</strong>. Quota updates immediately; renewal invoice adjusts on the 28th.</>
                   ) : (
-                    <>Select an official Telstra Wholesale 5G mobile plan to get connected. All plans include unlimited AU standard calls & texts with zero lock-in contract.</>
+                    <>Select a JustMobile SIM-only mobile plan to get connected. All plans include unlimited AU standard calls & texts with zero lock-in contract.</>
                   )}
                 </p>
 
@@ -2973,7 +2973,7 @@ export default function AccountPage() {
                           </li>
                           <li>
                             <span className={styles.featureCheck}>✓</span>
-                            <span>Telstra Wholesale {plan.network || '5G'}</span>
+                            <span>JustMobile {plan.network || '5G'}</span>
                           </li>
                           <li>
                             <span className={styles.featureCheck}>✓</span>
@@ -3031,7 +3031,7 @@ export default function AccountPage() {
                             <strong style={{ color: '#142420' }}>${targetPlan.price.toFixed(2)} / month</strong>
                           </div>
                           <div className={styles.portalNoticeText}>
-                            <strong>Activation Quota:</strong> Your new service will be provisioned on Telstra Wholesale 5G with {targetPlan.dataGb}GB data allowance and zero lock-in contract.
+                            <strong>Activation Quota:</strong> Your new service will be provisioned on our {targetPlan.network || '5G'} mobile network with {targetPlan.dataGb}GB data allowance and zero lock-in contract.
                           </div>
                         </>
                       )}
@@ -3246,7 +3246,7 @@ export default function AccountPage() {
                   <div style={{ background: '#fbfdfa', border: '1.5px solid #dce4d8', borderRadius: '12px', padding: '16px', marginBottom: '18px' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '8px' }}>
                       <span style={{ fontSize: '13px', fontWeight: 700, color: '#142420' }}>
-                        Select Available Number from Telstra Wholesale Pool:
+                        Select Available 04XX Mobile Number:
                       </span>
                       <button
                         type="button"

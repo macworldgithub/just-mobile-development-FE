@@ -398,7 +398,7 @@ export default function OrderFlowModal({ isOpen, onClose, config, onExplorePhone
                       <span className={styles.optionCheckIcon}>✓</span>
                       <div className={styles.publicOptionContent}>
                         <strong>Keep your current mobile number</strong>
-                        <p>Transfer seamlessly from Telstra, Optus, Vodafone or any AU carrier with zero downtime.</p>
+                        <p>Transfer seamlessly from any Australian mobile carrier with zero downtime.</p>
                         <p style={{ marginTop: '6px', padding: '8px 10px', background: '#f4faee', border: '1px solid #c6dfb9', borderRadius: '8px', color: '#1e3a16', fontSize: '12.5px' }}>
                           <strong>Important:</strong> You will need your <strong>current provider&apos;s Account Number</strong> (found on a recent bill for postpaid) or registered <strong>Date of Birth</strong> (for prepaid). Keep your old SIM active until transfer completes.
                         </p>
@@ -408,7 +408,7 @@ export default function OrderFlowModal({ isOpen, onClose, config, onExplorePhone
                       <span className={styles.optionCheckIcon}>✓</span>
                       <div className={styles.publicOptionContent}>
                         <strong>Or get a fresh 04XX mobile number</strong>
-                        <p>Instant wholesale allocation from Telstra Wholesale 5G ready immediately upon account setup.</p>
+                        <p>Instant 04XX number allocation ready immediately upon account setup.</p>
                       </div>
                     </div>
                   </div>
@@ -476,7 +476,7 @@ export default function OrderFlowModal({ isOpen, onClose, config, onExplorePhone
                         <span>${config.plan.pricePerMonth}/mth</span>
                       </div>
                       <span className={styles.itemSub}>
-                        Telstra Wholesale 5G · Unlimited AU Calls & SMS · No lock-in
+                        JustMobile {config.plan.network || '5G'} · Unlimited AU Calls & SMS · No lock-in
                       </span>
                     </div>
                   )}

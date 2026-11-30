@@ -14,7 +14,7 @@ export default function TrustBar() {
           <line x1="15" y1="14" x2="15" y2="3" />
         </svg>
       ),
-      text: 'Telstra Wholesale Network',
+      text: '1.4M+ sq km coverage footprint',
     },
     {
       id: 'choices',

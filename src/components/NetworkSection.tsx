@@ -3,6 +3,7 @@
 
 import React from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import styles from './NetworkSection.module.css';
 
 export default function NetworkSection() {
@@ -38,7 +39,7 @@ export default function NetworkSection() {
               </svg>
               <div className={styles.overlayText}>
                 <strong>A big country.</strong>
-                <span>A trusted wholesale network.</span>
+                <span>Reliable mobile coverage.</span>
               </div>
             </div>
           </div>
@@ -52,16 +53,18 @@ export default function NetworkSection() {
               Fresh perspective.
             </h2>
             <p className={styles.description}>
-              Our mobile service is powered by the Telstra Wholesale Mobile Network.
-              Familiar high-speed infrastructure. A refreshingly straightforward experience.
+              JUSTmobile uses the Telstra Wholesale Mobile Network,{' '}
+              <Link href="/coverage" style={{ textDecoration: 'underline', fontWeight: 600 }}>
+                click here
+              </Link>{' '}
+              to learn more.
             </p>
 
             <div className={styles.statBlock}>
               <strong className={styles.statNumber}>1.4M+</strong>
               <span className={styles.statLabel}>
-                square kilometres in the
-                <br />
-                Telstra Wholesale coverage footprint
+                The Telstra Wholesale Mobile Network covers more than 1.4 million
+                sq km of Australia&apos;s landmass.
               </span>
             </div>
 
@@ -82,8 +85,9 @@ export default function NetworkSection() {
             </div>
 
             <p className={styles.disclaimer}>
-              Opens the official predicted outdoor coverage map. Coverage varies by location, device and conditions.
-              The wholesale footprint differs from Telstra retail coverage; maps are a guide, not a guarantee.
+              Opens the official predicted outdoor coverage map prepared in accordance with
+              the Telecommunications (Mobile Network Coverage Maps) Industry Standard 2026.
+              Actual coverage varies by location, device and conditions.
             </p>
           </div>
         </div>

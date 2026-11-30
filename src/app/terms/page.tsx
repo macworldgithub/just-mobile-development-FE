@@ -27,6 +27,9 @@ export default function TermsPage() {
             />
           </Link>
           <nav className={styles.navLinks}>
+            <Link href="/coverage" className={styles.navLink}>
+              Coverage Map
+            </Link>
             <Link href="/terms" className={`${styles.navLink} ${styles.activeNavLink}`}>
               Terms of Service
             </Link>
@@ -106,7 +109,11 @@ export default function TermsPage() {
           <section id="s3" className={styles.section}>
             <h2 className={styles.sectionHeader}>3. Network Access &amp; Coverage</h2>
             <p className={styles.textParagraph}>
-              JustMobile services are powered by the <strong>Telstra Wholesale Mobile Network</strong>. Coverage reaches more than 98.8% of the Australian population.
+              JUSTmobile uses the Telstra Wholesale Mobile Network,{' '}
+              <Link href="/coverage" style={{ textDecoration: 'underline', fontWeight: 600 }}>
+                click here
+              </Link>{' '}
+              to learn more. The Telstra Wholesale Mobile Network covers more than 1.4 million sq km of Australia&apos;s landmass.
             </p>
             <div className={styles.alertBox}>
               <strong>5G &amp; 4G Network Speeds:</strong> Download and upload speeds vary depending on your device hardware, network traffic, physical obstructions (e.g. terrain, tunnels, reinforced concrete), and distance from the mobile cell tower. Access to 5G requires an active 5G-compatible smartphone in a 5G coverage area.
@@ -134,7 +141,7 @@ export default function TermsPage() {
           <section id="s5" className={styles.section}>
             <h2 className={styles.sectionHeader}>5. Data Usage &amp; Monthly Allowances</h2>
             <p className={styles.textParagraph}>
-              Your JustMobile plan includes a generous monthly data allowance on the 4G and 5G Telstra Wholesale Network:
+              Your JustMobile plan includes a generous monthly data allowance on our 4G and 5G mobile network:
             </p>
             <ul className={styles.bulletList}>
               <li><strong>Monthly Cycle:</strong> Data allowances reset automatically on the 28th of each calendar billing month. Monthly data allowances do not accumulate or roll over between billing cycles.</li>

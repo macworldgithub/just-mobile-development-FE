@@ -146,7 +146,7 @@ export default function PrivacyPage() {
               We do <strong>not</strong> sell, rent, or trade your personal information to third-party advertisers. We disclose information only to organizations essential for delivering your mobile service:
             </p>
             <ul className={styles.bulletList}>
-              <li><strong>Wholesale Carrier Partners:</strong> Telcoinabox / Octane and the Telstra Wholesale Network to provision and manage your mobile SIM/eSIM and network connectivity.</li>
+              <li><strong>Wholesale Carrier Partners:</strong> Our wholesale telecommunications network and provisioning partners to provision and manage your mobile SIM/eSIM and network connectivity.</li>
               <li><strong>Hardware Distributors:</strong> Leader Computers to fulfill physical handset orders and manage courier delivery to your address.</li>
               <li><strong>Payment Processors:</strong> Westpac Quickstream for processing authorized monthly service charges.</li>
               <li><strong>Law Enforcement &amp; Emergency Authorities:</strong> As authorized or required by Australian law (e.g. warrants under the <em>Telecommunications (Interception and Access) Act 1979</em>).</li>

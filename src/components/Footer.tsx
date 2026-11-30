@@ -68,6 +68,9 @@ export default function Footer({ onNavigateSection, onOpenCis }: FooterProps) {
               <a href="#network" onClick={(e) => handleNav(e, 'network')}>
                 Our network
               </a>
+              <Link href="/coverage">
+                Coverage map
+              </Link>
             </div>
 
             {/* Column 2 */}
@@ -152,8 +155,11 @@ export default function Footer({ onNavigateSection, onOpenCis }: FooterProps) {
             apply to all mobile services.
           </p>
           <p>
-            JustMobile mobile services are powered by the Telstra Wholesale Mobile
-            Network. Coverage depends on your location, device and conditions. 5G requires a
+            JUSTmobile uses the Telstra Wholesale Mobile Network,{' '}
+            <Link href="/coverage" style={{ color: '#d5f879', textDecoration: 'underline', fontWeight: 600 }}>
+              click here
+            </Link>{' '}
+            to learn more. Coverage depends on your location, device and conditions. 5G requires a
             compatible device, eligible plan and coverage. We acknowledge the
             Traditional Custodians of the lands on which we live and connect, and
             pay respect to Elders past and present.
@@ -163,15 +169,13 @@ export default function Footer({ onNavigateSection, onOpenCis }: FooterProps) {
         {/* Footer Bottom Line */}
         <div className={styles.footerBottom}>
           <span>© 2026 JustMobile. Just more possibility.</span>
-          <a
-            href="https://www.telstrawholesale.com.au"
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            href="/coverage"
             className={styles.madeForAu}
           >
             <span>Made for Australia</span>
             <span className={styles.arrowIcon}>↗</span>
-          </a>
+          </Link>
         </div>
       </div>
 

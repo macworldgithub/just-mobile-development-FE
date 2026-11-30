@@ -149,7 +149,7 @@ export default function Home() {
         {/* 6. Switching (New mobile. Same you. 3-step switch process) */}
         <SwitchingSection />
 
-        {/* 7. Network & Coverage (Telstra Wholesale 98.8% Coverage + Postcode Checker) */}
+        {/* 7. Network & Coverage (Coverage Footprint + Coverage Map Link) */}
         <NetworkSection />
 
         {/* 8. Bele Operational AI Assistance */}

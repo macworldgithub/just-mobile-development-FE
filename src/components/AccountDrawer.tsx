@@ -67,7 +67,7 @@ export default function AccountDrawer({
                     <span className={styles.statusDot}></span>
                     <span className={styles.statusText}>Authenticated Session</span>
                   </div>
-                  <span className={styles.networkTag}>5G Telstra Wholesale</span>
+                  <span className={styles.networkTag}>5G Mobile Network</span>
                 </div>
 
                 <div className={styles.mobileNumberRow}>

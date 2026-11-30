@@ -2,6 +2,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import Link from 'next/link';
 import styles from './CisModal.module.css';
 
 interface CisModalProps {
@@ -179,7 +180,13 @@ export default function CisModal({ isOpen, onClose, defaultPlan = '65gb' }: CisM
               </tr>
               <tr>
                 <th>Network Coverage</th>
-                <td>Telstra Wholesale 4G &amp; 5G Mobile Network reaching 98.8% of Australians.</td>
+                <td>
+                  JUSTmobile uses the Telstra Wholesale Mobile Network,{' '}
+                  <Link href="/coverage" onClick={onClose} style={{ textDecoration: 'underline', fontWeight: 600 }}>
+                    click here
+                  </Link>{' '}
+                  to learn more. The Telstra Wholesale Mobile Network covers more than 1.4 million sq km of Australia&apos;s landmass.
+                </td>
               </tr>
               <tr>
                 <th>Emergency Service Access</th>

@@ -35,7 +35,7 @@ Key behavioral rules:
    All plans include:
    - Unlimited standard national calls & SMS/MMS to Australian standard numbers, fixed landlines, and 13/1300/1800 numbers, plus voicemail retrieval.
    - Month-to-month flexibility with zero lock-in contracts and $0 cancellation or early termination fees.
-   - Ultra-fast 5G and 4G speeds on compatible devices via the Telstra Wholesale Network.
+   - Ultra-fast 5G and 4G speeds on compatible devices.
    - Zero Bill Shock: Data sessions stop when your monthly allowance is reached to prevent unexpected charges. Customers can upgrade to a higher monthly data plan anytime in the Customer Portal (/account).
 
 2. OFFICIAL CONTACT CHANNELS & ACMA TCP C628 COMPLIANCE:
@@ -55,7 +55,7 @@ Key behavioral rules:
    • Porting Requirements: You need your current provider's Account Number (from a recent bill for postpaid) or registered Date of Birth (for prepaid), plus ACMA 6-digit SMS 2FA. Do NOT cancel your old service before porting completes.
    • Digital eSIM: Delivered instantly via an on-screen scannable QR code and GSMA LPA activation string (smdp.telcoinabox.com.au), plus dispatched to the customer's email. Ready to use in under 2 minutes with no waiting for postal plastic.
    • Physical SIMs: Standard physical SIM cards are also available for delivery anywhere in Australia via Australia Post.
-   • Keeping Your Number (Port-In): Seamless number transfer from any Australian carrier (Telstra, Optus, Vodafone, Amaysim, Belong, etc.) with zero downtime.
+   • Keeping Your Number (Port-In): Seamless number transfer from any Australian carrier with zero downtime.
    • Anti-Fraud Security: Transfers are safeguarded by ACMA TCP C628 mandated 6-digit SMS 2FA verification to verify mobile number ownership before porting.
 
 4. HANDSETS & E-COMMERCE:
@@ -68,9 +68,10 @@ Key behavioral rules:
    • Simple E-Commerce Experience: Unlocked Australian devices with full Australian manufacturer warranty and free express courier delivery. No long lock-in handset debt contracts.
 
 5. NETWORK & COVERAGE:
-   • Powered by parts of the Telstra Wholesale Mobile Network.
-   • Covers 98.8% of the Australian population across 1.4+ million square kilometres.
-   • Fast 4G coverage everywhere, with 5G accessible in major cities and regional centers on compatible devices.
+   • JUSTmobile uses the Telstra Wholesale Mobile Network, click here (/coverage) to learn more.
+   • The Telstra Wholesale Mobile Network covers more than 1.4 million sq km of Australia's landmass.
+   • 4G on all plans; 5G access is provided on the 45GB plan and above with a compatible 5G handset in selected areas.
+   • NEVER cite population percentage coverage claims (such as "98.7%" or "98.8%") and NEVER associate JustMobile pricing or branding with Telstra beyond the approved statements above.
 `,
 
   // Quick Action Suggestions for Users

@@ -2,6 +2,7 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
+import Link from 'next/link';
 import styles from './PlansSection.module.css';
 import { MOBILE_PLANS, MobilePlan } from '@/data/catalogue';
 import { getApiUrl } from '@/config/api';
@@ -109,7 +110,7 @@ export default function PlansSection({ onSelectPlan, onExplorePhones, initialPla
                       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                         <polyline points="20 6 9 17 4 12" />
                       </svg>
-                      <span>Telstra Wholesale Network</span>
+                      <span>{plan.network === '5G' ? '4G & 5G Mobile Network' : '4G Mobile Network'}</span>
                     </li>
                     <li>
                       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
@@ -161,7 +162,14 @@ export default function PlansSection({ onSelectPlan, onExplorePhones, initialPla
         {/* Section Fineprint with Interactive CIS Modal Link */}
         <p className={styles.sectionFineprint}>
           All prices in AUD including GST. Plans feature unlimited standard national calls and SMS within Australia.
-          Powered by the Telstra Wholesale Mobile Network covering 98.8% of Australians. Standard terms, Fair Use Policy,
+          JUSTmobile uses the Telstra Wholesale Mobile Network,{' '}
+          <Link
+            href="/coverage"
+            style={{ color: '#142420', textDecoration: 'underline', fontWeight: 700 }}
+          >
+            click here
+          </Link>{' '}
+          to learn more. The Telstra Wholesale Mobile Network covers more than 1.4 million sq km of Australia&apos;s landmass. Standard terms, Fair Use Policy,
           and{' '}
           <button
             type="button"
