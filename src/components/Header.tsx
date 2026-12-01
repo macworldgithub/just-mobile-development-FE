@@ -69,7 +69,11 @@ export default function Header({ onOpenAccount, onNavigateSection }: HeaderProps
             </Link>
           </div>
           <div className={styles.announcementRight}>
-            <span>Live Australia-wide · 5G & eSIM Ready</span>
+            <span>Live Australia-wide · 5G &amp; eSIM Ready</span>
+            <span aria-hidden="true"> · </span>
+            <Link href="/dfsv" className={styles.announcementLink}>
+              <strong>DFSV Support</strong>
+            </Link>
           </div>
         </div>
       </div>
@@ -331,6 +335,13 @@ export default function Header({ onOpenAccount, onNavigateSection }: HeaderProps
             >
               Help & Support
             </a>
+            <Link
+              href="/dfsv"
+              className={styles.mobileNavItem}
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              Domestic &amp; Family Violence Support
+            </Link>
             <div className={styles.mobileAccountWrapper}>
               {user ? (
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>

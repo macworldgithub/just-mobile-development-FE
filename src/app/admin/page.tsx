@@ -53,6 +53,11 @@ interface SupportCaseRecord {
   invoiceId?: string | null;
   category?: string | null;
   urgent: boolean;
+  restricted?: boolean;
+  doNotContactAccountDetails?: boolean;
+  safeContactChannel?: string | null;
+  safeContactTime?: string | null;
+  dfvProtectionApplied?: boolean;
   status: 'OPEN' | 'IN_PROGRESS' | 'RESOLVED';
   adminNote?: string | null;
   createdAt: string;
@@ -814,13 +819,42 @@ export default function AdminPage() {
                                   {c.caseType.replace(/_/g, ' ').toUpperCase()}
                                 </span>
                                 {c.urgent && <span className={styles.urgentBadge}>URGENT</span>}
+                                {c.restricted && (
+                                  <span
+                                    style={{
+                                      display: 'inline-block',
+                                      padding: '2px 8px',
+                                      borderRadius: '999px',
+                                      fontSize: '10.5px',
+                                      fontWeight: 800,
+                                      letterSpacing: '0.06em',
+                                      background: '#7f1d1d',
+                                      color: '#fecaca',
+                                      border: '1px solid #ef4444',
+                                    }}
+                                  >
+                                    RESTRICTED
+                                  </span>
+                                )}
                               </div>
                             </td>
                             <td>
                               <div style={{ fontWeight: 600 }}>{c.contactName || (c.custNo ? `Cust #${c.custNo}` : 'Guest')}</div>
                               <div style={{ fontSize: '12px', color: '#9cb5a8' }}>
-                                {c.contactEmail || '—'}{c.custNo ? ` · #${c.custNo}` : ''}
+                                {c.doNotContactAccountDetails ? 'Suppressed (safe channel only)' : c.contactEmail || '—'}
+                                {c.custNo ? ` · #${c.custNo}` : ''}
                               </div>
+                              {c.doNotContactAccountDetails && (
+                                <div style={{ fontSize: '11.5px', color: '#fca5a5', fontWeight: 700, marginTop: '4px' }}>
+                                  DO NOT contact account email/phone
+                                </div>
+                              )}
+                              {c.safeContactChannel && (
+                                <div style={{ fontSize: '12px', color: '#D5F879', marginTop: '3px' }}>
+                                  Safe channel: {c.safeContactChannel}
+                                  {c.safeContactTime ? ` (${c.safeContactTime})` : ''}
+                                </div>
+                              )}
                             </td>
                             <td style={{ maxWidth: '340px' }}>
                               <div style={{ lineHeight: 1.45, color: '#ffffff' }}>{c.summary}</div>

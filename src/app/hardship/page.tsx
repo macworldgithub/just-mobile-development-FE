@@ -3,6 +3,7 @@
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
+import { QuickExitButton } from '@/components/QuickExitButton';
 import styles from './hardship.module.css';
 
 export const metadata = {
@@ -35,6 +36,10 @@ export default function HardshipPage() {
             <Link href="/hardship" className={`${styles.navLink} ${styles.activeNavLink}`}>
               Financial Hardship
             </Link>
+            <Link href="/dfsv" className={styles.navLink}>
+              DFSV Support
+            </Link>
+            <QuickExitButton variant="inline" />
             <Link href="/" className={styles.backHomeBtn}>
               <span>← Back to Home</span>
             </Link>
@@ -136,18 +141,22 @@ export default function HardshipPage() {
 
           {/* Section 4 */}
           <section id="h4" className={styles.section}>
-            <h2 className={styles.sectionHeader}>4. Domestic &amp; Family Violence Support</h2>
+            <h2 className={styles.sectionHeader}>4. Domestic, Family &amp; Sexual Violence Support (DFSV)</h2>
             <div className={styles.alertBox}>
-              <strong>Priority Care:</strong> If you are experiencing domestic or family violence, your physical safety and communication access are paramount. We handle your account with prioritized sensitivity.
+              <strong>Priority Care &amp; Protection:</strong> If you are experiencing domestic, family, or sexual violence, your safety and connection come first. Read our dedicated{' '}
+              <Link href="/dfsv" style={{ textDecoration: 'underline', fontWeight: 700, color: 'inherit' }}>
+                DFSV Support Policy
+              </Link>{' '}
+              for full confidential options and 24/7 crisis contacts (000 / 1800RESPECT 1800 737 732).
             </div>
             <p className={styles.textParagraph}>
-              We can help you:
+              Under the ACMA Telecommunications DFSV Industry Standard 2025, we can help you:
             </p>
             <ul className={styles.bulletList}>
-              <li>Safely separate or transfer your mobile service to a new, private account.</li>
-              <li>Change your mobile number free of charge with zero disruption.</li>
-              <li>Ensure your location and billing address remain completely confidential.</li>
-              <li>Exempt you from standard documentation requirements that could compromise your safety.</li>
+              <li>Urgently prioritise suspension reversal or reconnection if your service was disrupted.</li>
+              <li>Provide a minimum 30-day protection hold from disconnection, collection referrals, and late fees.</li>
+              <li>Safely separate or transfer your mobile service to a private account with $0 separation fees, or arrange an equivalent service.</li>
+              <li>Keep your address, billing details, and preferred safe contact channel strictly confidential — never demanding police reports, AVOs, or unsafe proof.</li>
             </ul>
           </section>
 
@@ -229,6 +238,7 @@ export default function HardshipPage() {
           </section>
         </article>
       </main>
+      <QuickExitButton variant="floating" />
     </div>
   );
 }

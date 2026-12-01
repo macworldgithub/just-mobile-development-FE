@@ -113,6 +113,9 @@ export default function Footer({ onNavigateSection, onOpenCis }: FooterProps) {
               <Link href="/hardship">
                 Financial assistance
               </Link>
+              <Link href="/dfsv">
+                Domestic &amp; Family Violence Support
+              </Link>
             </div>
           </div>
         </div>

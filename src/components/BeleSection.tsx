@@ -185,7 +185,7 @@ export default function BeleSection() {
           {
             role: 'assistant',
             content:
-              "I'm here to help! Our plans start from $31/mth (15GB) up to $67/mth (180GB). JUSTmobile uses the Telstra Wholesale Mobile Network — visit our Coverage Map page (/coverage) to learn more.",
+              "I'm here to help! Our plans start from $31/mth (15GB) up to $67/mth (180GB). JUSTmobile uses the Telstra Wholesale Mobile Network — visit our [Coverage Map](/coverage) page to learn more.",
           },
         ]);
       }

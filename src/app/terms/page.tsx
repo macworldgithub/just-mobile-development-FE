@@ -39,6 +39,9 @@ export default function TermsPage() {
             <Link href="/hardship" className={styles.navLink}>
               Financial Hardship
             </Link>
+            <Link href="/dfsv" className={styles.navLink}>
+              DFSV Support
+            </Link>
             <Link href="/" className={styles.backHomeBtn}>
               <span>← Back to Home</span>
             </Link>

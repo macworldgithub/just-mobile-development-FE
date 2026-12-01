@@ -18,6 +18,7 @@ interface PlanCisDetails {
   dataGb: number;
   costPerGb: number;
   network: string;
+  speedCap: string;
   tier?: string;
   internationalIncluded?: boolean;
 }
@@ -30,6 +31,7 @@ const PLAN_DATA: Record<string, PlanCisDetails> = {
     dataGb: 15,
     costPerGb: 2.07,
     network: '4G LTE',
+    speedCap: 'Up to 100/100 Mbps download/upload',
     internationalIncluded: false,
   },
   '45gb': {
@@ -39,6 +41,7 @@ const PLAN_DATA: Record<string, PlanCisDetails> = {
     dataGb: 45,
     costPerGb: 0.80,
     network: '5G Ultra',
+    speedCap: 'Up to 150/150 Mbps download/upload',
     internationalIncluded: true,
   },
   '65gb': {
@@ -48,6 +51,7 @@ const PLAN_DATA: Record<string, PlanCisDetails> = {
     dataGb: 65,
     costPerGb: 0.62,
     network: '5G Ultra',
+    speedCap: 'Up to 150/150 Mbps download/upload',
     internationalIncluded: true,
   },
   '100gb': {
@@ -57,6 +61,7 @@ const PLAN_DATA: Record<string, PlanCisDetails> = {
     dataGb: 100,
     costPerGb: 0.48,
     network: '5G Ultra',
+    speedCap: 'Up to 150/150 Mbps download/upload',
     internationalIncluded: true,
   },
   '120gb': {
@@ -66,6 +71,7 @@ const PLAN_DATA: Record<string, PlanCisDetails> = {
     dataGb: 120,
     costPerGb: 0.48,
     network: '5G Ultra',
+    speedCap: 'Up to 250/250 Mbps download/upload',
     internationalIncluded: true,
   },
   '150gb': {
@@ -75,6 +81,7 @@ const PLAN_DATA: Record<string, PlanCisDetails> = {
     dataGb: 150,
     costPerGb: 0.41,
     network: '5G Ultra',
+    speedCap: 'Up to 250/250 Mbps download/upload',
     internationalIncluded: true,
   },
   '180gb': {
@@ -84,6 +91,7 @@ const PLAN_DATA: Record<string, PlanCisDetails> = {
     dataGb: 180,
     costPerGb: 0.37,
     network: '5G Ultra',
+    speedCap: 'Up to 250/250 Mbps download/upload',
     internationalIncluded: true,
   },
 };
@@ -155,6 +163,10 @@ export default function CisModal({ isOpen, onClose, defaultPlan = '65gb' }: CisM
                 <td>${plan.costPerGb.toFixed(2)} per GB</td>
               </tr>
               <tr>
+                <th>Max Download / Upload Speed</th>
+                <td>{plan.speedCap} (actual speeds vary by coverage, terrain, congestion &amp; device)</td>
+              </tr>
+              <tr>
                 <th>Contract Term</th>
                 <td>Month-to-month. No lock-in contract. Cancel anytime.</td>
               </tr>
@@ -174,9 +186,13 @@ export default function CisModal({ isOpen, onClose, defaultPlan = '65gb' }: CisM
                 <th>International Calls &amp; SMS</th>
                 <td>
                   {plan.internationalIncluded
-                    ? 'Unlimited standard calls & SMS from Australia to 15 selected countries.'
-                    : 'Not included on this plan (included on 45GB+ plans).'}
+                    ? 'Unlimited standard calls & SMS from Australia to 15 selected countries: China, France, Germany, Greece, Hong Kong, India, Ireland, Malaysia, New Zealand, Singapore, South Korea, Thailand, United Kingdom, USA, and Vietnam.'
+                    : 'Not included on this plan (unlimited standard calls & SMS to 15 countries including New Zealand are included on 45GB+ plans).'}
                 </td>
+              </tr>
+              <tr>
+                <th>Overseas International Roaming</th>
+                <td>Not included / not supported (service is for domestic use within Australia).</td>
               </tr>
               <tr>
                 <th>Network Coverage</th>
@@ -190,7 +206,7 @@ export default function CisModal({ isOpen, onClose, defaultPlan = '65gb' }: CisM
               </tr>
               <tr>
                 <th>Emergency Service Access</th>
-                <td>Calls to Triple Zero (000) and 112 are always completely free of charge.</td>
+                <td>Calls to Triple Zero (000) and 112 are free of charge when within compatible Australian mobile network coverage.</td>
               </tr>
               <tr>
                 <th>Billing Cycle &amp; Auto-Pay</th>

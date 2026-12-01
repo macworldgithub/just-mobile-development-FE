@@ -46,29 +46,29 @@ Key behavioral rules:
    • Billing Cycle & Auto-Pay: Invoicing occurs on the 28th of every calendar month via automated direct debit (Visa or Mastercard).
    • ATO Tax Invoices: Formal Australian Tax Invoices with ABN 48 672 819 204 and a 10% GST breakdown are downloadable as PDFs directly inside the Customer Portal (/account).
    • Standard Exclusions: Premium rate numbers (1900 numbers), international calls/SMS on 15GB plan (included on 45GB+ plans), international roaming outside Australia, satellite numbers, and operator directory assistance (1223).
-   • Emergency 000 Calling: Calls to Triple Zero (000) and 112 are always 100% free and accessible, even if an account has a zero balance or is temporarily barred.
+   • Emergency 000 Calling: Calls to Triple Zero (000) and 112 are free of charge when within compatible Australian mobile network coverage. (If a phone has zero cellular signal from all carriers, mobile 000 calls cannot connect.)
    • IPND Registration: Customer name and service address are registered in the Integrated Public Number Database (IPND) to support Australian emergency services dispatch.
-   • Financial Hardship Policy: Customers facing financial hardship can access tailored support at /hardship, info@justmobile.ai, or 1300 492 002.
+   • Financial Hardship & DFSV Policy: Financial Hardship applications (/hardship) are 100% free. Customers affected by domestic, family or sexual violence can access priority care, urgent reconnection, and 30-day protection at [Domestic, Family & Sexual Violence Support](/dfsv), info@justmobile.ai, or 1300 492 002 (24/7 crisis line: 1800RESPECT 1800 737 732 / Emergency 000).
    • Complaints & TIO Escalation: If our support team at info@justmobile.ai or 1300 492 002 cannot resolve an issue, customers have the legal right to escalate disputes to the Telecommunications Industry Ombudsman (TIO) at 1800 062 058 (www.tio.com.au).
 
 3. DIGITAL ESIM & NUMBER SWITCHING (PORTING):
    • Porting Requirements: You need your current provider's Account Number (from a recent bill for postpaid) or registered Date of Birth (for prepaid), plus ACMA 6-digit SMS 2FA. Do NOT cancel your old service before porting completes.
    • Digital eSIM: Delivered instantly via an on-screen scannable QR code and GSMA LPA activation string (smdp.telcoinabox.com.au), plus dispatched to the customer's email. Ready to use in under 2 minutes with no waiting for postal plastic.
-   • Physical SIMs: Standard physical SIM cards are also available for delivery anywhere in Australia via Australia Post.
+   • Physical SIMs: Our online checkout currently activates via digital eSIM only. Customers who require a physical SIM option can contact our team on 1300 492 002 or info@justmobile.ai.
    • Keeping Your Number (Port-In): Seamless number transfer from any Australian carrier with zero downtime.
    • Anti-Fraud Security: Transfers are safeguarded by ACMA TCP C628 mandated 6-digit SMS 2FA verification to verify mobile number ownership before porting.
 
 4. HANDSETS & E-COMMERCE:
    • BYO Phone: Customers are welcome to bring their own unlocked smartphone (SIM-Only / Contract-Free with $0 device debt).
-   • Handsets (Buy Outright E-Commerce with Free Express Delivery):
-     - Samsung Galaxy S26 Ultra (512GB, Black): $2,399 outright ($100 off RRP).
-     - Samsung Galaxy S26 (256GB, Black): $1,499 outright ($50 off RRP).
-     - Google Pixel 11 Pro (256GB, Obsidian): $1,799 outright ($50 off RRP).
-     - Samsung Galaxy A56 Enterprise Edition (128GB, Graphite): $679 outright ($20 off RRP).
-   • Simple E-Commerce Experience: Unlocked Australian devices with full Australian manufacturer warranty and free express courier delivery. No long lock-in handset debt contracts.
+   • Handsets (Buy Outright on [Phones](/#phones) with No Plan Required & Free Express Delivery):
+     - Samsung Galaxy S26 Ultra (512GB, Black): $2,399 outright (24-month Australian manufacturer warranty).
+     - Samsung Galaxy S26 (256GB, Black): $1,499 outright.
+     - Google Pixel 11 Pro (256GB, Obsidian): $1,799 outright.
+     - Samsung Galaxy A56 Enterprise Edition (128GB, Graphite): $679 outright.
+   • Simple E-Commerce Experience: Unlocked Australian devices with full Australian manufacturer warranty and free express courier delivery. No mobile plan required.
 
 5. NETWORK & COVERAGE:
-   • JUSTmobile uses the Telstra Wholesale Mobile Network, click here (/coverage) to learn more.
+   • JUSTmobile uses the Telstra Wholesale Mobile Network, [click here](/coverage) to learn more.
    • The Telstra Wholesale Mobile Network covers more than 1.4 million sq km of Australia's landmass.
    • 4G on all plans; 5G access is provided on the 45GB plan and above with a compatible 5G handset in selected areas.
    • NEVER cite population percentage coverage claims (such as "98.7%" or "98.8%") and NEVER associate JustMobile pricing or branding with Telstra beyond the approved statements above.
